@@ -1,5 +1,5 @@
 # ZUILIANG
-IT enginer living in nagoya,japan
+IT engineer living in nagoya,japan
 ### 📜 Certifications & Learning Roadmap 
 
 #### ☁️ AWS Certifications
